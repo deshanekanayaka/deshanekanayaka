@@ -9,8 +9,6 @@ Computer Science, First Class Honours, University of Westminster.
 | Project | What it does |
 | --- | --- |
 | [fynd](https://github.com/deshanekanayaka/fynd) | Finds a real, unsolved problem inside a research paper and hands you the blueprint to build the solution. Python, Postgres, Claude. |
-| [sponsa](https://github.com/deshanekanayaka/sponsa) | London software roles at UK employers licensed to sponsor a work visa. Free, no account. Design done, code next. |
-| [retell](https://github.com/deshanekanayaka/retell) | Five minutes a day drilling your own interview stories out loud, against real question variants. |
 
 ### Shipped
 
