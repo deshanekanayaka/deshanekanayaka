@@ -16,7 +16,7 @@ Computer Science, First Class Honours, University of Westminster.
 | --- | --- |
 | [claimlens](https://github.com/deshanekanayaka/claimlens) | Damage claim triage. Three model calls inspect the photos against the claim and return a verdict with risk flags, streamed to the page as it runs. |
 | [diacify](https://github.com/deshanekanayaka/diacify) | Diabetes risk for clinicians. A random forest scores in process, Postgres row-level security end to end. 89% to 94% accuracy across 662 patients. |
-| [tracky](https://github.com/deshanekanayaka/Tracky) | Chrome extension that logs your job applications to your own Google Sheet. No copy and paste, no third-party platform. |
+
 
 ### How I work
 
