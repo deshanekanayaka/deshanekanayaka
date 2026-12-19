@@ -2,9 +2,6 @@
 
 Software developer and founding contributor at Ferro Maps, London.
 
-At Ferro Maps I build the London parking data pipeline. OpenStreetMap and plain rules settle most
-rows for free, and a model only sees the rows the rules cannot settle.
-
 Computer Science, First Class Honours, University of Westminster.
 
 ### Building
