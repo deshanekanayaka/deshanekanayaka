@@ -1,20 +1,37 @@
-# 👋 Hi, I'm Deshan
+# Deshan
 
-🎓 **Computer Science Graduate, First Class Honours** @ University of Westminster
-📍 London, UK
+Software developer and founding contributor at Ferro Maps, London.
 
-🚀 **Currently:** Backend AI Engineering Intern @ FlyRank, building RAG pipelines, structured-output systems, and agent workflows with FastAPI, Anthropic/OpenAI models, Supabase, and Zod.
+At Ferro Maps I build the London parking data pipeline. OpenStreetMap and plain rules settle most
+rows for free, and a model only sees the rows the rules cannot settle.
 
-🏗️ **Recent Work**
+Computer Science, First Class Honours, University of Westminster.
 
-* **[Fynd](https://github.com/deshanekanayaka/fynd)** — Building an evidence-first project finder for final-year students. It narrows a domain to a real problem, backs every claim with a cited paper, statistic, or existing product, and drafts the proposal students take to a supervisor.
-* **[Diacify](https://github.com/deshanekanayaka/diacify)** — Rebuilt a clinical decision support system from scratch after examiner feedback, improving Random Forest accuracy from 89% to 94% across a 662-patient dataset.
-* **[Multi-Modal Claim Verification Agent](https://github.com/deshanekanayaka/hackerrank-orchestrate-june26)** — Ranked **#234 out of 1,773** at HackerRank Orchestrate (June 2026). Deterministic gates handle safety-critical routing, while the LLM handles the rest.
+### Building
 
-💻 **Tech I Use Daily:** React · TypeScript · Python · FastAPI · Tailwind CSS · SQL
+| Project | What it does |
+| --- | --- |
+| [fynd](https://github.com/deshanekanayaka/fynd) | Finds a real, unsolved problem inside a research paper and hands you the blueprint to build the solution. Python, Postgres, Claude. |
+| [sponsa](https://github.com/deshanekanayaka/sponsa) | London software roles at UK employers licensed to sponsor a work visa. Free, no account. Design done, code next. |
+| [retell](https://github.com/deshanekanayaka/retell) | Five minutes a day drilling your own interview stories out loud, against real question variants. |
 
-🧭 **How I Work:** I write tests. I document APIs. I ask why before I ask how.
+### Shipped
 
-🎸 **Beyond Code:** Yoga · Fingerstyle Guitar · Fantasy Novels (still waiting for my Hogwarts letter).
+| Project | What it does |
+| --- | --- |
+| [claimlens](https://github.com/deshanekanayaka/claimlens) | Damage claim triage. Three model calls inspect the photos against the claim and return a verdict with risk flags, streamed to the page as it runs. |
+| [diacify](https://github.com/deshanekanayaka/diacify) | Diabetes risk for clinicians. A random forest scores in process, Postgres row-level security end to end. 89% to 94% accuracy across 662 patients. |
+| [tracky](https://github.com/deshanekanayaka/Tracky) | Chrome extension that logs your job applications to your own Google Sheet. No copy and paste, no third-party platform. |
 
-📫 **Reach Out:** [Portfolio](https://tharidu.dev/) · [LinkedIn](https://www.linkedin.com/in/thariduekanayaka/) · [Email](mailto:deshan.ekan@gmail.com)
+### How I work
+
+I write tests. I document the design decision and what it costs to change later. I ask why before
+I ask how.
+
+### Stack
+
+Python &middot; TypeScript &middot; FastAPI &middot; React &middot; Postgres
+
+### Elsewhere
+
+[Portfolio](https://tharidu.dev/) &middot; [LinkedIn](https://www.linkedin.com/in/thariduekanayaka/) &middot; [Email](mailto:deshan.ekan@gmail.com)
