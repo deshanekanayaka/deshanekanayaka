@@ -1,6 +1,6 @@
 # Deshan
 
-Software developer and founding contributor at Ferro Maps, London.
+Software developer at Faber Motors, London.
 
 Computer Science, First Class Honours, University of Westminster.
 
